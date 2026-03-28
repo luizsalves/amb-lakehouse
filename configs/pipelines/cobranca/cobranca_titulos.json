@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "cobranca_titulos",
+  "domain": "cobranca",
+  "schedule": "@daily",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}

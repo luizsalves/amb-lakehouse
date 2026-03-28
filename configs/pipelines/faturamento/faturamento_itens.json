@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "faturamento_itens",
+  "domain": "faturamento",
+  "schedule": "@daily",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}

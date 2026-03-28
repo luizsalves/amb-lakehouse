@@ -1,0 +1,12 @@
+name: "amb_lakehouse"
+version: "1.0.0"
+profile: "amb_lakehouse"
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+
+models:
+  amb_lakehouse:
+    +materialized: view

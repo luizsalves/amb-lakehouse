@@ -1,0 +1,13 @@
+amb_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      method: none
+      host: trino
+      port: 8080
+      user: dbt
+      database: lakehouse
+      schema: default
+      threads: 4
+      http_scheme: http

@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "inadimplencia_envelhecimento",
+  "domain": "inadimplencia",
+  "schedule": "0 4 * * *",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}

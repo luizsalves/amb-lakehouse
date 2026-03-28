@@ -1,0 +1,7 @@
+name: deploy-dev
+on: workflow_dispatch
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "deploy dev"

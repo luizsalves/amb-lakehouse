@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "faturamento_receita",
+  "domain": "faturamento",
+  "schedule": "0 2 * * *",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}

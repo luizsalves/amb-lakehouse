@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "inadimplencia_clientes",
+  "domain": "inadimplencia",
+  "schedule": "@daily",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}

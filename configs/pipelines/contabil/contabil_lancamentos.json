@@ -1,0 +1,12 @@
+{
+  "pipeline_name": "contabil_lancamentos",
+  "domain": "contabil",
+  "schedule": "0 3 * * *",
+  "active": true,
+  "layers": [
+    "landing",
+    "bronze",
+    "prata",
+    "ouro"
+  ]
+}
